@@ -217,10 +217,61 @@ nav a:hover {
     margin: 0 auto;
 }
 
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+/* Carousel wrapper with navigation buttons */
+.carousel-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.carousel-container {
+    flex: 1;
+    overflow: hidden;
+}
+
+.carousel {
+    display: flex;
+    transition: transform 0.4s ease;
+    gap: 1.5rem;
+}
+
+.carousel-item {
+    flex: 0 0 calc(33.333% - 1rem);
+    opacity: 0.5;
+    transform: scale(0.85);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.carousel-item.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Carousel navigation buttons */
+.carousel-btn {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.carousel-btn:hover {
+    background-color: var(--primary-light);
+    transform: scale(1.1);
+}
+
+.carousel-btn:active {
+    transform: scale(0.95);
 }
 
 .project-card {
@@ -253,6 +304,7 @@ nav a:hover {
     color: var(--text-secondary);
     font-size: 0.9rem;
 }
+
 
 /* Footer */
 footer {
@@ -308,9 +360,9 @@ footer {
 
 /* Responsive */
 @media (max-width: 768px) {
-    
-    
-    
+
+
+
     header {
         padding: 1rem;
     }
@@ -354,7 +406,7 @@ footer {
         display: none;
         flex-direction: column;
         gap: 1rem;
-        box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
         border: 1px solid #eee;
     }
 
@@ -372,5 +424,26 @@ footer {
 
     .cta-button {
         display: none;
+    }
+
+    .carousel-item {
+        flex: 0 0 calc(100% - 0px);
+        opacity: 0.4;
+        transform: scale(0.9);
+    }
+
+    .carousel-item.active {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .carousel-wrapper {
+        gap: 1rem;
     }
 }

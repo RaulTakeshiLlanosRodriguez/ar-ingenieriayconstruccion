@@ -209,100 +209,99 @@ nav a:hover {
 
 /* Projects Section */
 .projects {
-    padding: 5rem 2rem;
+  padding: 5rem 2rem;
 }
 
 .projects-container {
-    max-width: 1200px;
-    margin: 0 auto;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 /* Carousel wrapper with navigation buttons */
 .carousel-wrapper {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-    margin-top: 3rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 3rem;
 }
 
 .carousel-container {
-    flex: 1;
-    overflow: hidden;
+  flex: 1;
+  overflow: hidden;
 }
 
 .carousel {
-    display: flex;
-    transition: transform 0.4s ease;
-    gap: 1.5rem;
+  display: flex;
+  transition: transform 0.4s ease;
+  gap: 1.5rem;
 }
 
 .carousel-item {
-    flex: 0 0 calc(33.333% - 1rem);
-    opacity: 0.5;
-    transform: scale(0.85);
-    transition: opacity 0.4s ease, transform 0.4s ease;
+  flex: 0 0 calc(33.333% - 1rem);
+  opacity: 0.5;
+  transform: scale(0.85);
+  transition: opacity 0.4s ease, transform 0.4s ease;
 }
 
 .carousel-item.active {
-    opacity: 1;
-    transform: scale(1);
+  opacity: 1;
+  transform: scale(1);
 }
 
 /* Carousel navigation buttons */
 .carousel-btn {
-    background-color: var(--primary);
-    color: white;
-    border: none;
-    border-radius: 50%;
-    width: 50px;
-    height: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: background-color 0.3s ease, transform 0.2s ease;
-    font-size: 1.2rem;
-    flex-shrink: 0;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  font-size: 1.2rem;
+  flex-shrink: 0;
 }
 
 .carousel-btn:hover {
-    background-color: var(--primary-light);
-    transform: scale(1.1);
+  background-color: var(--primary-light);
+  transform: scale(1.1);
 }
 
 .carousel-btn:active {
-    transform: scale(0.95);
+  transform: scale(0.95);
 }
 
 .project-card {
-    background: var(--neutral-light);
-    border-radius: 12px;
-    overflow: hidden;
-    transition: box-shadow 0.3s ease;
+  background: var(--neutral-light);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
 }
 
 .project-image {
-    width: 100%;
-    height: 200px;
-    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 3rem;
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .project-info {
-    padding: 1.5rem;
+  padding: 1.5rem;
 }
 
 .project-info h3 {
-    color: var(--primary);
-    margin-bottom: 0.5rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
 }
 
 .project-info p {
-    color: var(--text-secondary);
-    font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
 }
 
 
@@ -426,24 +425,29 @@ footer {
         display: none;
     }
 
-    .carousel-item {
-        flex: 0 0 calc(100% - 0px);
-        opacity: 0.4;
-        transform: scale(0.9);
-    }
+    .carousel {
+    gap: 0;
+  }
 
-    .carousel-item.active {
-        opacity: 1;
-        transform: scale(1);
-    }
+  .carousel-item {
+    flex: 0 0 100%;
+    opacity: 0.4;
+    transform: scale(0.9);
+    margin-right: 0;
+  }
 
-    .carousel-btn {
-        width: 40px;
-        height: 40px;
-        font-size: 1rem;
-    }
+  .carousel-item.active {
+    opacity: 1;
+    transform: scale(1);
+  }
 
-    .carousel-wrapper {
-        gap: 1rem;
-    }
+  .carousel-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .carousel-wrapper {
+    gap: 1rem;
+  }
 }
